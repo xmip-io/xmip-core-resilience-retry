@@ -3,7 +3,7 @@ name = "xmip-core-resilience-retry"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-resilience-retry"
+repository = "https://github.com/xmip-io/xmip-core-resilience-retry"
 description = "Retry guard: a retryable failure below the attempt limit is tried again after a delay, flat or backing off. A xmip-core-resilience technology."
 publish.workspace = true
 
